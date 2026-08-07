@@ -442,7 +442,7 @@ export default function LacakLaporan() {
     if (!hasLive) return;
     const interval = setInterval(() => loadReports(true), 15000);
     return () => clearInterval(interval);
-  }, [reports, loadReports]);
+  }, [loadReports]);
 
   // ── PDF Download ──
   const handleDownload = async (report: ReportRecord) => {
